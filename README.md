@@ -1,21 +1,19 @@
 # API Readiness Project
 
-## 🚀 Live Deployment
+## Live Deployment URL
 
-https://your-api.onrender.com
+https://datanexus-solutions.onrender.com
 
-## 📘 Swagger Docs
+## Swagger Documentation
 
-https://your-api.onrender.com/api-docs
+https://datanexus-solutions.onrender.com/api-docs
 
-## 🔐 Environment Variables
+## Environment Variables
 
 - PORT
 - MONGO_URI
 
-## ⚙️ Local Setup
+## Local Setup
 
-```bash
 npm install
 npm start
-```
