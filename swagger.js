@@ -5,17 +5,16 @@ const options = {
     openapi: "3.0.0",
     info: {
       title: "User API",
-      version: "1.0.0"
+      version: "1.0.0",
+      description: "CRUD API with Swagger Documentation"
     },
     servers: [
       {
-        url: "http://localhost:5000"
+        url: "https://datanexus-solutions.onrender.com"
       }
     ]
   },
   apis: ["./routes/*.js"]
 };
 
-const swaggerSpec = swaggerJSDoc(options);
-
-module.exports = swaggerSpec;
+module.exports = swaggerJSDoc(options);
